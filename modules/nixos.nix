@@ -44,7 +44,7 @@ in
 
       settings = {
         admin = {
-          listen = "unix//run/capi/admin.sock";
+          listen = "unix//run/capi/admin.sock|0660";
           config.persist = false;
         };
 
