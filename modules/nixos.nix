@@ -76,7 +76,7 @@ in
     };
 
     systemd.services.caddy.serviceConfig = {
-      UMask = "0007";
+      UMask = "0002";
       AmbientCapabilities = [ "CAP_NET_BIND_SERVICE" ];
     };
   };
