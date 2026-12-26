@@ -50,11 +50,11 @@ in
       {
         Service = {
           ExecStartPost = lib.mkAfter [
-            "${cfg.package}/bin/capi add ${name} ${upstream}"
+            "+${cfg.package}/bin/capi add ${name} ${upstream}"
           ];
 
           ExecStopPost = lib.mkAfter [
-            "${cfg.package}/bin/capi remove ${name}"
+            "+${cfg.package}/bin/capi remove ${name}"
           ];
         };
       }) config.services.capi.apps;
